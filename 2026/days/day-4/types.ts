@@ -1,0 +1,1 @@
+export type SIGN = '?' | 'r' | 'o' | 'y' | 'g' | 'b' | 'v'
